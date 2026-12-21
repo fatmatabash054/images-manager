@@ -83,3 +83,17 @@ healthcheck, and requests the login page on every push / pull request.
 
 ## Attribution
 This is my own project, built as coursework (OS Lab - Assignment #2).
+## Deploy on a VPS
+Tested on an iximiuz Labs Docker Playground (free plan).
+
+1. Check Git and Docker: `git --version && docker --version && docker compose version`
+2. If missing (Ubuntu): `sudo apt update && sudo apt install -y git curl && curl -fsSL https://get.docker.com | sudo sh`
+3. Clone: `git clone https://github.com/fatmatabash054/images-manager.git && cd images-manager`
+4. Configure: `cp .env.example .env` and change the passwords
+5. Build and run: `docker compose up -d --build`
+6. Verify: `docker compose ps`, then expose port 8080 publicly
+
+## Production URL
+https://6b113e78bad28ee0411004ac-d63cc6.node-eu-d241.iximiuz.com
+
+(Temporary: available only while the playground session is running.)
